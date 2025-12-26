@@ -1,0 +1,14 @@
+ 
+{
+ "name":"QR Kitchen",
+ "short_name":"QR Kitchen",
+ "start_url":".",
+ "display":"standalone",
+ "theme_color":"#2563eb",
+ "background_color":"#ffffff",
+ "icons":[{
+  "src":"logo.png",
+  "sizes":"512x512",
+  "type":"image/png"
+ }]
+}
