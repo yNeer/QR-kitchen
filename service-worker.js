@@ -1,8 +1,6 @@
- 
 self.addEventListener("install",e=>{
  e.waitUntil(
-  caches.open("qr-kitchen")
-  .then(c=>c.addAll(["./","./index.html","./logo.png"]))
+  caches.open("qrk").then(c=>c.addAll(["./","./index.html"]))
  );
 });
 self.addEventListener("fetch",e=>{
